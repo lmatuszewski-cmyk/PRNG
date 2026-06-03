@@ -1,0 +1,1 @@
+The file contains detailed results of studying the statistical properties of number sequences produced by chosen pseudorandom number generators available in the 17 most popular programming environments: Python, C++, C, C#, Arduino, Visual Basic, Matlab, Java, JavaScript, Go, Kotlin, Julia, Delphi, PHP, Ruby, Rust, R, as well as in libraries dedicated to these environments.
